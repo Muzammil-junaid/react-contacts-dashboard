@@ -1,0 +1,6 @@
+{
+  "name": "Contacts Dashboard",
+  "description": "A responsive single-page Contacts Management Dashboard built with React, Tailwind CSS, and Supabase with full CRUD operations, live search, and profile previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
